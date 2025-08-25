@@ -1,0 +1,5 @@
+{
+  "name": "Generator Prompt Veo 3 - Gaya Yoimiya",
+  "description": "Sebuah aplikasi untuk menghasilkan prompt storyboard 6 adegan yang detail untuk model text-to-video Veo 3. Aplikasi ini memiliki antarmuka yang terinspirasi oleh Naganohara Yoimiya dari Genshin Impact dan menghasilkan prompt dalam format yang terstruktur dengan baik, termasuk terjemahan bahasa Inggris dan output JSON.",
+  "requestFramePermissions": []
+}
